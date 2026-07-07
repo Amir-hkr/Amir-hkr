@@ -87,9 +87,9 @@ AI & Machine Learning Developer from Iran 🇮🇷
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Amir-hkr&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Amir-hkr&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amir-hkr&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Amir-hkr&layout=compact&theme=tokyonight)
 
 ---
 
