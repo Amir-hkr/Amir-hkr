@@ -93,10 +93,5 @@ AI & Machine Learning Developer from Iran 🇮🇷
 
 ---
 
-## 📫 Contact
-
-📧 Email: your-email@example.com
-
----
 
 ⭐ Thanks for visiting my profile!
